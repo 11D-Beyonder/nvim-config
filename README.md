@@ -10,7 +10,7 @@ On Windows, the built-in terminal uses `pwsh` when available and falls back to `
 
 On Linux over SSH, Neovim uses OSC 52 to copy text to the client terminal's clipboard, so `yy` can copy a line to your Mac. Both iTerm2 and WezTerm support this; in iTerm2, enable **Settings → General → Selection → Applications in terminal may access clipboard**. Other environments retain automatic clipboard provider selection. Paste from the Mac with `⌘V`: WezTerm ignores OSC 52 clipboard read requests, so Neovim's `p` can wait and time out.
 
-`mini.pairs` automatically inserts matching closing quotes and brackets while typing in Insert mode. `mini.icons` provides filetype icons and a compatibility layer for plugins that use the `nvim-web-devicons` API.
+`mini.pairs` automatically inserts matching closing quotes and brackets while typing in Insert mode. `mini.surround` uses its default `sa`, `sd`, `sr`, `sf`, `sF`, and `sh` mappings to add, delete, replace, find, and highlight surrounding pairs. `mini.icons` provides filetype icons and a compatibility layer for plugins that use the `nvim-web-devicons` API.
 
 `catppuccin` is the active colorscheme, with automatic integrations enabled. `auto-dark-mode.nvim` switches the system background mode and updates the colorscheme automatically.
 
